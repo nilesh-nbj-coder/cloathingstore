@@ -1,0 +1,30 @@
+[project]
+name = "cloathing-store"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.141.1",
+    "groq>=0.37.1",
+    "jinja2>=3.1.6",
+    "langchain>=1.3.16",
+    "langchain-groq>=1.1.3",
+    "langgraph>=1.2.11",
+    "logfire[fastapi]>=4.41.0",
+    "nest-asyncio>=1.6.0",
+    "passlib[bcrypt]>=1.7.4",
+    "pydantic-ai>=2.33.0",
+    "pydantic-ai-slim[tavily]>=2.33.0",
+    "pymongo>=4.17.0",
+    "python-dotenv>=1.2.3",
+    "python-multipart>=0.0.32",
+    "uvicorn>=0.52.4",
+]
+
+[project.scripts]
+cloathing-store = "cloathing_store:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
