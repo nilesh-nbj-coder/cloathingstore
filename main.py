@@ -34,7 +34,7 @@ app.mount("/uploads", StaticFiles(directory="uploads"), name="uploads")
 # Serve Frontend natively
 app.mount("/", StaticFiles(directory="Frontend", html=True), name="frontend")
 
-#main function to call service
+#main function to call service new
 if __name__ == "__main__":
     print("⚙️ Starting backend server (FastAPI)...")
     uvicorn.run(app, host="0.0.0.0", port=8000)
